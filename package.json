@@ -20,6 +20,6 @@
   },
   "homepage": "https://github.com/hongmd/userscript-improved#readme",
   "devDependencies": {
-    "terser": "^5.44.0"
+    "terser": "^5.51.3"
   }
 }
